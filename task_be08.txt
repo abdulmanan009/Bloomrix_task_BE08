@@ -1,0 +1,70 @@
+Software Engineering / PHP & Laravel
+BE08 - SQL Queries, Joins, and Database Operations
+Description
+Study the following topics:
+• SQL introduction.
+• Database and table creation:
+o CREATE DATABASE
+o CREATE TABLE
+o ALTER TABLE
+o DROP TABLE
+• CRUD operations:
+o INSERT
+o SELECT
+o UPDATE
+o DELETE
+• Filtering:
+o WHERE
+o AND
+o OR
+o IN
+o BETWEEN
+o LIKE
+o IS NULL
+• Sorting and limiting:
+o ORDER BY
+o LIMIT
+• Aggregate functions:
+o COUNT()
+o SUM()
+o AVG()
+o MIN()
+o MAX()
+• Grouping:
+o GROUP BY
+o HAVING
+• SQL joins:
+o INNER JOIN
+o LEFT JOIN
+o RIGHT JOIN
+• Subqueries.
+• Transactions:
+o BEGIN
+o COMMIT
+o ROLLBACK
+• Introduction to indexes and query performance.
+
+Instructions
+Learn how to interact with relational databases using SQL. Understand CRUD operations, filtering, sorting, joins, aggregation, and subqueries.
+
+Assignment Details
+Description
+Continue working with the database created in task BE07.
+Assignment Requirements:
+Write SQL queries to:
+1. Insert at least 20 students.
+2. Insert teachers and courses.
+3. Enroll students in different courses.
+4. Display all students.
+5. Search students by name and email.
+6. Display students enrolled in a specific course.
+7. Display students along with their course names using JOIN.
+8. Display courses along with the number of enrolled students.
+9. Find courses with more than five enrolled students.
+10. Calculate average student attendance.
+11. Find students who are not enrolled in any course.
+12. Update student information.
+13. Delete a test student.
+14. Demonstrate a transaction with rollback.
+15. Write at least two subqueries.
+16. Compare a query with and without an appropriate index using EXPLAIN.
